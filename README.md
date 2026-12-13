@@ -1,5 +1,9 @@
 # Lantern Cove
 
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/elliotrasmussens727-cmyk/lantern-cove-fishing/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/elliotrasmussens727-cmyk/lantern-cove-fishing/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+
 A small fishing game at dusk, played in a desktop browser from static files.
 No build step, no network: serve this folder (or just open `game/index.html`)
 and cast.

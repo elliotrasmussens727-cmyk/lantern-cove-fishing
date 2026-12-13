@@ -2,7 +2,9 @@
 // game/ folder, plain static files a desktop browser loads offline (game/index.html, one canvas
 // file with no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library.
+// judge reads, with the vendored make.fun library. The game itself: charge a cast from the pier,
+// hook the fish when the bobber plunges, then reel against its surges without snapping the line;
+// every catch is weighed into the log and sold, and the day's coins go to the tackle shop.
 //
 // Play it locally by serving game/ with any static server, then open game/index.html.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
@@ -24,9 +26,10 @@ mkdirSync(join(out, 'screenshots'), { recursive: true });
 if (existsSync(join(here, 'screenshots'))) cpSync(join(here, 'screenshots'), join(out, 'screenshots'), { recursive: true });
 
 // The scorer's own caps (reference/gate.json): only text_max_bytes shapes the bytes; the others refuse an entry the
-// scorer would refuse (more than 4 screenshots or one over 256 KiB; more than 993 files in game/ or 48 MiB of game
-// files, in all, or a path under game/ over 1000 bytes: game/ counts beside /output's own 1000-entry cap, its
-// screenshots/ and dossier.json).
+// scorer would refuse. The screenshot cap comes from the gate's screenshots row: 3 to 4 shots of the game itself,
+// each at most 256 KiB, so the dossier sheet stays small enough for the judge to read at a glance. The rest:
+// more than 993 files in game/ or 48 MiB of game files in all, or a path under game/ over 1000 bytes (game/
+// counts beside /output's own 1000-entry cap, its screenshots/ and dossier.json).
 const caps: DossierCaps = {
   text_max_bytes: 163840,
   screenshots: { max: 4, max_bytes: 262144 },
